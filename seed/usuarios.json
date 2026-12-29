@@ -1,0 +1,50 @@
+[
+  {
+    "usuario": "admin1",
+    "nombre": "Administrador 1",
+    "rol": "admin",
+    "clave": "dg-9chter"
+  },
+  {
+    "usuario": "admin2",
+    "nombre": "Administrador 2",
+    "rol": "admin",
+    "clave": "dg-u6v5sp"
+  },
+  {
+    "usuario": "asesor1",
+    "nombre": "Asesor 1",
+    "rol": "asesor",
+    "clave": "dg-sc962h"
+  },
+  {
+    "usuario": "asesor2",
+    "nombre": "Asesor 2",
+    "rol": "asesor",
+    "clave": "dg-9vd8kb"
+  },
+  {
+    "usuario": "asesor3",
+    "nombre": "Asesor 3",
+    "rol": "asesor",
+    "clave": "dg-2rhujw"
+  },
+  {
+    "usuario": "asesor4",
+    "nombre": "Asesor 4",
+    "rol": "asesor",
+    "clave": "dg-sc87pv"
+  },
+  {
+    "usuario": "asesor5",
+    "nombre": "Asesor 5",
+    "rol": "asesor",
+    "clave": "dg-dgamab"
+  },
+  {
+    "usuario": "separador",
+    "nombre": "Separador",
+    "rol": "separador",
+    "clave": "dg-cr9v76"
+  }
+]
